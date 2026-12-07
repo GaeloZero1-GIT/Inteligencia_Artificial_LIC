@@ -19,7 +19,7 @@ En la imagen elegida quedaron sin etiquetar elementos evidentes como la carreta 
 * **Ausencia en el vocabulario de COCO:** El dataset COCO contiene 80 categorías predefinidas; clases específicas como carreta, caja de cartón, costal/bolsa de basura o gorra no existen en el modelo, debido a esto, YOLO asimila la carreta a la clase más cercana (`truck`) o confunde la bolsa negra con un `handbag` al rozar el umbral mínimo (`conf=0.25`).
 * **Oclusión y escala:** Algunas personas al fondo y los detalles como los edificios son demasiado pequeños o se ven de forma parcial, quedando por debajo del umbral de confianza.
 
-## 3. Comparación entre la celda CLI y `model(...)`
+## 3. Comparación entre la celda CLI y `model`
 
 Las predicciones no son idénticas, aunque coinciden en los objetos principales. 
 La celda CLI invoca directamente los pesos preentrenados originales de `yolov8n.pt`, logrando mayor precisión y cajas más limpias. 
